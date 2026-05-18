@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class Array5 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the array size: ");
+        int n = sc.nextInt();
+        System.out.println("Enter the array elements: ");
+        int[] num = new int[n];
+        for(int i = 0; i <n; i++){
+            num[i]=sc.nextInt();
+        }
+        for(int i = 0; i <n; i++){
+            for(int j = i+1; j < n; j++){
+                if(num[i]==num[j]){
+                    System.out.println(num[i]+" is duplicate");
+                }
+            }
+        }
+    }
+}
