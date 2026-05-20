@@ -5,11 +5,11 @@ public class patternrightangletriangle {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the number: ");
         int n = sc.nextInt();
-        int a = 1;
+        int a = 10;
         for (int i = n; i >= 1; i--) {
             for (int j = 1; j <= i; j++) {
                 System.out.print(a+ " ");
-                a++;
+                a--;
             }
             System.out.println("");
         }
